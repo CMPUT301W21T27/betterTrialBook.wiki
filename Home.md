@@ -3,13 +3,19 @@
 ### Experiment
 
 *** Format ***
-Story Number: Story
-Rationale: Describe rationale, why is it important and what is the purpose or functionality being discussed. Is it related to other features.
-Story Points / Estimate: How big is this story
-Risk: Rank risk Low, Medium, High. High means it needs to be done, and done right.
-Status: In progress? Done?
+> Story Number: Story
+
+> Rationale: Describe rationale, why is it important and what is the purpose or functionality being discussed. Is it related to other features.
+
+> Story Points / Estimate: How big is this story
+
+> Risk: Rank risk Low, Medium, High. High means it needs to be done, and done right.
+
+> Status: In progress? Done?
+
 > Aside from user story, rationale, story points, and and risk level, should the backlog contain anything else?
 You should consider associating tasks or sub tasks to the story.
+
 *** Format ***
 
 US 01.01.01
