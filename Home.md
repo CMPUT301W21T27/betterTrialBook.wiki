@@ -123,15 +123,36 @@ Status: TODO
 
 US 02.01.01
 As an experimenter, I want to ask a question about an experiment.
-Points:
+
+Rationale: This is important for allowing experimenters to ask for clarifications regarding the experiment, thus ensuring that the results are properly modeling what the owner wanted to find out. These questions can be answered and are thus related to the functionality of answering questions.
+
+Story Points: 4
+
+Risk: Medium
+
+Status: TODO
 
 US 02.02.01
 As an experimenter or owner, I want to ask to reply to questions about an experiment.
-Points:
+
+Rationale: This allows users to make clarifications on the experiment so that the results are as accurate as possible for the data being researched. This is related to asking questions, as users can only answer a question if it is first asked.
+
+Story Points: 4
+
+Risk: Medium
+
+Status: TODO
 
 US 02.03.01
 As an experimenter or owner, I want to browse questions and replies about an experiment.
-Points:
+
+Rationale: To prevent a large number of repeat questions, if users can browse other questions and replies, there is a chance they can find the answer to the question they are looking for. This will encourage a less crowded and more focused question and answer forum where users can quickly and efficiently find any clarifications they need regarding the experiment. This is related to posting and replying to experiments as all of those questions and answers must be displayed together for an experiment.
+
+Story Points: 3
+
+Risk: Medium
+
+Status: TODO
 
 ### QR Codes
 
