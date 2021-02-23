@@ -1,6 +1,6 @@
 ### **Backlog**
 
-### ## Experiment
+### Experiment
 
 US 01.01.01
 As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.
