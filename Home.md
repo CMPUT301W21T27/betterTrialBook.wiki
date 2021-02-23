@@ -1,7 +1,5 @@
 ### **Backlog**
 
-### Experiment
-
 *** Format ***
 > Story Number: Story
 
@@ -18,9 +16,19 @@ You should consider associating tasks or sub tasks to the story.
 
 *** Format ***
 
+
+### Experiment
+
 US 01.01.01
 As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.
-Points: 
+
+Rationale: Without being able to publish experiments, there will be nothing to add trials to. The purpose is to act as a point where experimenters can register trials related to a certain problem (described in the experiment description), as well as view the collective results of all the trials. Publishing an experiment will be related to adding trials to the published experiment, as well as viewing the experiment.
+
+Story Points: 5
+
+Risk: High
+
+Status: TODO
 
 US 01.02.01
 As an owner, I want to unpublish an experiment.
