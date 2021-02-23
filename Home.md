@@ -24,7 +24,7 @@ As an owner, I want to publish an experiment with a description, a region, and a
 
 Rationale: Without being able to publish experiments, there will be nothing to add trials to. The purpose is to act as a point where experimenters can register trials related to a certain problem (described in the experiment description), as well as view the collective results of all the trials. Publishing an experiment will be related to adding trials to the published experiment, as well as viewing the experiment.
 
-Story Points: 5
+Story Points: 3
 
 Risk: High
 
@@ -32,35 +32,91 @@ Status: TODO
 
 US 01.02.01
 As an owner, I want to unpublish an experiment.
-Points:
+
+Rationale: In case a mistake is made when publishing the experiment, the user should be able to unpublish it so they can publish the proper experiment. This will be related to publishing experiments.
+
+Story Points: 3
+
+Risk: Medium
+
+Status: TODO
 
 US 01.03.01
 As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 01.04.01
 As an owner or experimenter, I want to subscribe to an experiment to participate in it.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 01.05.01
 As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 01.08.01
 As an owner, I want to ignore certain experimenters results.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 01.09.01
 As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 01.06.01
 As an owner or experimenter, I want to see histograms of the results of trials.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 01.07.01
 As an owner or experimenter, I want to see plots of the results of trials over time.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 
 ### Questions
