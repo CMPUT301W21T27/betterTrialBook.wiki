@@ -44,11 +44,11 @@ Status: TODO
 US 01.03.01
 As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.
 
-Rationale: 
+Rationale: If the owner does not want more trials to be added, whether this is because they only want data from a certain time frame or otherwise, they need to be able to prevent users from adding trial results. However, the experiment results should still be viewable so that the information gathered from the experiment can be shared. This will be related to adding trials to experiments.
 
-Story Points: 
+Story Points: 2
 
-Risk: 
+Risk: Medium
 
 Status: TODO
 
