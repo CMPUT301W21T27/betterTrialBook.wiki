@@ -66,55 +66,55 @@ Status: TODO
 US 01.05.01
 As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.
 
-Rationale: 
+Rationale: This is how data will be collected for experiments and is important for producing results. This is connected to publishing experiments since there needs to be an existing experiment for the experimenter to add trials to.
 
-Story Points: 
+Story Points: 4
 
-Risk: 
+Risk: High
 
 Status: TODO
 
 US 01.08.01
 As an owner, I want to ignore certain experimenters results.
 
-Rationale: 
+Rationale: In case there are clear indications of bad results such as experimenters maliciously faking data, it is necessary to be able to remove those data entries so that the entire experiment's results are not ruined. This is related to adding trials to an experiment, as it allows the owner to monitor those added entries.
 
-Story Points: 
+Story Points: 4
 
-Risk: 
+Risk: Low
 
 Status: TODO
 
 US 01.09.01
 As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.
 
-Rationale: 
+Rationale: In cases where there are a lot of trials added to an experiment, it will be difficult to get an idea of the overall results of an experiment simply scrolling through those results. Thus, computing statistics for each experiment based on its respective trials will allow users to view details about results quickly and easily. This is related to adding trials to an experiment as each time a new trial is added, these statistics must be recomputed.
 
-Story Points: 
+Story Points: 5
 
-Risk: 
+Risk: Medium
 
 Status: TODO
 
 US 01.06.01
 As an owner or experimenter, I want to see histograms of the results of trials.
 
-Rationale: 
+Rationale: In cases where there are a lot of trials added to an experiment, it will be difficult to get an idea of the overall results of an experiment simply scrolling through those results. Thus, computing statistics for each experiment based on its respective trials will allow users to view general results quickly and easily. This is related to adding trials to an experiment as each time a new trial is added, these statistics must be recomputed.
 
-Story Points: 
+Story Points: 5
 
-Risk: 
+Risk: Medium
 
 Status: TODO
 
 US 01.07.01
 As an owner or experimenter, I want to see plots of the results of trials over time.
 
-Rationale: 
+Rationale: In cases where there are a lot of trials added to an experiment, it will be difficult to get an idea of the results over time of an experiment simply scrolling through those results. Thus, computing statistics for each experiment based on its respective trials will allow users to view the results over time quickly and easily, providing insight into how results have changed as time has passed. This is related to adding trials to an experiment as each time a new trial is added, these statistics must be recomputed.
 
-Story Points: 
+Story Points: 5
 
-Risk: 
+Risk: Medium
 
 Status: TODO
 
