@@ -55,11 +55,11 @@ Status: TODO
 US 01.04.01
 As an owner or experimenter, I want to subscribe to an experiment to participate in it.
 
-Rationale: 
+Rationale: Allowing users to subscribe to an experiment makes it easier for the user to find the experiment again and view or add any new trial results. This will then allow the user to access the experiment through a bookmark. Any user will be able to add trials to an experiment, though, subscriptions are just for an individual user's convenience.
 
-Story Points: 
+Story Points: 4
 
-Risk: 
+Risk: Low
 
 Status: TODO
 
