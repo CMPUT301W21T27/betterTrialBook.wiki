@@ -1,6 +1,6 @@
 ### **Backlog**
 
-Experiment
+### ## Experiment
 
 US 01.01.01
 As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.
@@ -31,7 +31,7 @@ As an owner or experimenter, I want to see plots of the results of trials over t
 
 
 
-Questions
+### Questions
 
 US 02.01.01
 As an experimenter, I want to ask a question about an experiment.
@@ -42,7 +42,7 @@ As an experimenter or owner, I want to ask to reply to questions about an experi
 US 02.03.01
 As an experimenter or owner, I want to browse questions and replies about an experiment.
 
-QR Codes
+### QR Codes
 
 US 03.01.01
 As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to).
@@ -59,7 +59,7 @@ As an experimenter, I want to be able to register an arbitrary bar code (such as
 
 
 
-User profile
+### User profile
 
 US 04.01.01
 As an owner or experimenter, I want a profile with a unique username and my contact information.
@@ -80,7 +80,7 @@ As an experimenter, I want search results to show each experiment with its descr
 
 
 
-Location
+### Location
 
 US 06.01.01
 As an owner, I want to specify a Geo-location is required or not for trials.
