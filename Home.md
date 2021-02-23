@@ -70,7 +70,7 @@ As an owner or experimenter, I want to edit the contact information in my profil
 US 04.03.01
 As an owner or experimenter, I want to retrieve and show the profile of a presented username.
 
-Searching
+## Searching
 
 US 05.01.01
 As an experimenter, I want to specify a keyword, and search for all experiments that are available.
