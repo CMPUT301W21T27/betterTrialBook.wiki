@@ -158,15 +158,36 @@ Status: TODO
 
 US 03.01.01
 As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to).
-Points:
+
+Rationale: Generating printable QR codes will allow all users to efficiently obtain QR codes that can be used for other functionalities, like scanning QR codes.
+
+Story Points: 2
+
+Risk: Low
+
+Status: TODO
 
 US 03.02.01
 As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to.
-Points:
+
+Rationale: Scanning a QR code will eliminate the need to search through the app to find the proper experiment to add trials to, making the trial adding process easier and more efficient. This is related to generating QR codes, as these codes need to be linked to the correct experiment.
+
+Story Points: 4
+
+Risk: Low
+
+Status: TODO
 
 US 03.03.01
 As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial.
-Points:
+
+Rationale: This is a convenient solution for those who do not have access to a printer for printing off QR codes. This is related to scanning QR codes, as these bar codes will be scanned to indicate a certain result for a trial.
+
+Story Points: 3
+
+Risk: Low
+
+Status: TODO
 
 
 
@@ -178,25 +199,60 @@ Points:
 
 US 04.01.01
 As an owner or experimenter, I want a profile with a unique username and my contact information.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 04.02.01
 As an owner or experimenter, I want to edit the contact information in my profile.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 04.03.01
 As an owner or experimenter, I want to retrieve and show the profile of a presented username.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 ### Searching
 
 US 05.01.01
 As an experimenter, I want to specify a keyword, and search for all experiments that are available.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 05.02.01
 As an experimenter, I want search results to show each experiment with its description, owner username, and status.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 
 
@@ -204,16 +260,44 @@ Points:
 
 US 06.01.01
 As an owner, I want to specify a Geo-location is required or not for trials.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 06.02.01
 As an experimenter, I want to add Geo-location to experimental trials that need it.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 06.03.01
 As an experimenter, I want to be warned about geo-location trials.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
 
 US 06.04.01
 As an experimenter, I want to see a map of geo-locations of a geo-location enabled expirement.
-Points:
+
+Rationale: 
+
+Story Points: 
+
+Risk: 
+
+Status: TODO
