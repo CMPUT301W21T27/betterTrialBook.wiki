@@ -200,33 +200,33 @@ Status: TODO
 US 04.01.01
 As an owner or experimenter, I want a profile with a unique username and my contact information.
 
-Rationale: 
+Rationale: Tracking a profile for a user will allow others to see who contributes to their experiments, as well as providing a way to contact them if they have any questions about their results. 
 
-Story Points: 
+Story Points: 2
 
-Risk: 
+Risk: Low
 
 Status: TODO
 
 US 04.02.01
 As an owner or experimenter, I want to edit the contact information in my profile.
 
-Rationale: 
+Rationale: In case there are any mistakes in entering contact information, or the contact information changes, the user has the ability to edit their details to provide accurate information for anyone looking at their profile. This is related to creating a user profile, simply providing editing functionality to that.
 
-Story Points: 
+Story Points: 2
 
-Risk: 
+Risk: Low
 
 Status: TODO
 
 US 04.03.01
 As an owner or experimenter, I want to retrieve and show the profile of a presented username.
 
-Rationale: 
+Rationale: If there are any questions or concerns about results in an experiment, the owner can select from the list of users that added trials to an experiment and view their contact details, allowing them to contact them about their concerns. This can lead to any confusion being solved as well as better experiment results. This is linked to creating a profile and can only be done for users that have profiles.
 
-Story Points: 
+Story Points: 2
 
-Risk: 
+Risk: Low
 
 Status: TODO
 
@@ -235,22 +235,22 @@ Status: TODO
 US 05.01.01
 As an experimenter, I want to specify a keyword, and search for all experiments that are available.
 
-Rationale: 
+Rationale: Searching allows users to find experiments that are related to topics that interest them in a quick and efficient manner. This will reduce the chances of certain experiments going unanswered because no one scrolled far enough to find them in the main list. This is related to publishing and unpublishing an experiment, as the list being searched must reflect those changes.
 
-Story Points: 
+Story Points: 1
 
-Risk: 
+Risk: Medium
 
 Status: TODO
 
 US 05.02.01
 As an experimenter, I want search results to show each experiment with its description, owner username, and status.
 
-Rationale: 
+Rationale: These details will provide more information to users browsing the list of experiments, making it easier for users to find the kinds of experiments they would like to take part in. This is related to publishing and unpublishing an experiment, as the list being searched must reflect those changes.
 
-Story Points: 
+Story Points: 1
 
-Risk: 
+Risk: Low
 
 Status: TODO
 
@@ -261,43 +261,43 @@ Status: TODO
 US 06.01.01
 As an owner, I want to specify a Geo-location is required or not for trials.
 
-Rationale: 
+Rationale: This allows certain people to perform more location-based experiments, while also leaving the freedom for people to publish more open experiments that do not have anything to do with location. This is related to publishing an experiment and should take place during that phase.
 
-Story Points: 
+Story Points: 1
 
-Risk: 
+Risk: Medium
 
 Status: TODO
 
 US 06.02.01
 As an experimenter, I want to add Geo-location to experimental trials that need it.
 
-Rationale: 
+Rationale: This allows the results of the trials to be associated with certain locations as the owner desires. This is related to adding trials to an experiment and should be done at the same time.
 
-Story Points: 
+Story Points: 1
 
-Risk: 
+Risk: Medium
 
 Status: TODO
 
 US 06.03.01
 As an experimenter, I want to be warned about geo-location trials.
 
-Rationale: 
+Rationale: This reduces the chance of experimenters performing trials for experiments that require geo-locations when they do not want to provide that information. This is related to adding trials to an experiment and should be done at the same time.
 
-Story Points: 
+Story Points: 1
 
-Risk: 
+Risk: Medium
 
 Status: TODO
 
 US 06.04.01
 As an experimenter, I want to see a map of geo-locations of a geo-location enabled expirement.
 
-Rationale: 
+Rationale: Being able to see a map of geo-locations allows users to easily identify where trials are taking place. This can give some insight into the results, depending on where the majority of the geo-locations are. This is related to viewing an experiment and should be accessed from the experiment page.
 
-Story Points: 
+Story Points: 4
 
-Risk: 
+Risk: Medium
 
 Status: TODO
