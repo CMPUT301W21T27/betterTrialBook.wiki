@@ -75,7 +75,7 @@ Risk: High
 Status: TODO
 
 US 01.08.01
-Owners can hide certain experimenters' results from the final results.
+Owners can add users to a blacklist for their experiment, hiding and ignoring their trials for the experiment.
 
 Rationale: In case there are clear indications of bad results such as experimenters maliciously faking data, it is necessary to be able to remove those data entries so that the entire experiment's results are not ruined. This is related to adding trials to an experiment, as it allows the owner to monitor those added entries.
 
