@@ -66,7 +66,7 @@ Status: TODO
 US 01.05.01
 As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.
 
-Rationale: This is how data will be collected for experiments and is important for producing results. This is connected to publishing experiments since there needs to be an existing experiment for the experimenter to add trials to.
+Rationale: This is how data will be collected for experiments and is important for producing results. Being able to execute trials and upload them separately in the case of being offline is important for encouraging experimenters to record trials no matter where they are or what sort of internet connection they have. Once they are back online, their results can then be uploaded. This is connected to publishing experiments since there needs to be an existing experiment for the experimenter to add trials to.
 
 Story Points: 4
 
