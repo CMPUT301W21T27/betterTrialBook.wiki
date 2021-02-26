@@ -7,4 +7,4 @@ The backlog is stored in the Project Tracking project under the Projects tab. It
 ### **User Interface Mockups and Storyboard Sequences**
 
 
-[Storyboard Slides](../blob/main/doc/team.txt)
+[Storyboard Slides](../blob/main/doc/Storyboard Slides.pdf)
