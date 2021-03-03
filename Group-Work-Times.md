@@ -4,7 +4,7 @@ Tuesdays 2:15pm
 * Shasta
 * Terence
 
-Wednesdays noon
+Wednesdays 2
 * Yash
 
 Thursdays 2:15
