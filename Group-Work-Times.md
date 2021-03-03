@@ -3,6 +3,7 @@ Tuesdays 2:15pm
 * Yash
 * Natasha
 * Shasta
+* Terence
 
 Wednesdays noon
 
