@@ -5,6 +5,6 @@ Tuesdays 2:15pm
 
 Wednesdays noon
 
-3/4
+Thursdays 2:15
 
-3/5
+Fridays noon
