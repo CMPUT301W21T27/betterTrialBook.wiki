@@ -10,6 +10,7 @@ Note that a snapshot of the current iteration has been saved in the doc folder u
 
 
 The storyboard slides can be found in the doc folder under the Code tab. The file is called 'Storyboard Slides.pdf'.
+Access it here: https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/Storyboard%20Slides.pdf
 
 
 ### **Object-Oriented Analysis**
