@@ -1,5 +1,7 @@
 # Backlog
 
+Total Story Points Completed: 0 / 70
+
 ### Experiment
 
 US 01.01.01
