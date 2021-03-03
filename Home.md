@@ -1,7 +1,7 @@
 ### **Product Backlog**
 
 
-The backlog is stored in the Project Tracking project under the Projects tab. It is a compilation of issues/story points that are relevant for the application. Each issue has a descriptive title, an issue number, a rationale, an amount of story points (1 to 5, increasing labour), a risk (High, Medium, Low) and a status. These issues are sorted into related categories, and then further sorted within those categories in descending order of risk.
+The [backlog](https://github.com/CMPUT301W21T27/betterTrialBook/projects/1) is stored in the Project Tracking project under the Projects tab. It is a compilation of issues/story points that are relevant for the application. Each issue has a descriptive title, an issue number, a rationale, an amount of story points (1 to 5, increasing labour), a risk (High, Medium, Low) and a status. These issues are sorted into related categories, and then further sorted within those categories in descending order of risk.
 
 Note that a snapshot of the current iteration has been saved in the doc folder under the Code tab. The file is called 'Project Tracking Snapshot - Iteration 1.pdf'. There is also an archive of all the user stories used for issues on the page 'Product Backlog Archive' of the wiki. These are for archival purposes only.
 
