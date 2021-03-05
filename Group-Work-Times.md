@@ -14,3 +14,4 @@ Fridays noon
 
 Friday 2:15
 * Shasta
+* Natasha
