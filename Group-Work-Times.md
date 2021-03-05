@@ -11,3 +11,6 @@ Thursdays 2:15
 * Natasha
 
 Fridays noon
+
+Friday 2:15
+* Shasta
