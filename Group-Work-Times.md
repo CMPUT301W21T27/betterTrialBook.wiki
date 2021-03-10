@@ -8,7 +8,6 @@ Wednesdays 2
 * Natasha
 
 Thursdays 2:15
-* Natasha
 
 Fridays noon
 
