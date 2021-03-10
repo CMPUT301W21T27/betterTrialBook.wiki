@@ -9,13 +9,14 @@ Note that a snapshot of the current iteration has been saved in the doc folder u
 
 ### **User Interface Mockups and Storyboard Sequences**
 
+The User Interface Mockups can be found in the doc folder under the Code tab. The file is called 'MockUp.pdf'.
+Access it [here](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp.pdf).
 
 The storyboard slides can be found in the doc folder under the Code tab. The file is called 'Storyboard Slides.pdf'.
 Access it [here](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/Storyboard%20Slides.pdf).
 
 
 ### **Object-Oriented Analysis**
-
 
 The UML diagram is version controlled in /docs. The file is called 'C301 UML Diagram.png'.
 ![](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/C301%20UML%20Diagram.png)
