@@ -13,7 +13,7 @@ The User Interface Mockups can be found in the doc folder under the Code tab. Th
 Access it [here](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp.pdf).
 
 The storyboard slides can be found in the doc folder under the Code tab. The file is called 'Storyboard Slides.pdf'.
-Access it [here](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/Storyboard%20Slides.pdf).
+Access it [here](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard.pdf).
 
 
 ### **Object-Oriented Analysis**
