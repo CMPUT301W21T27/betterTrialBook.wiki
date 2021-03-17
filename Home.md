@@ -13,14 +13,14 @@
 - [Product Backlog Project Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/1)
 - [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Text-Version)
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp/Mock%20Up.pdf)
-- [Storyboard Sequences](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard%20Slides/Storyboard%20Slides%20V1.pdf)
+- [Storyboard Sequences Version 1](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard%20Slides/Storyboard%20Slides%20V1.pdf)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Object-Oriented-Analysis)
 
 # Project Part 3 Deliverables
 - [Product Backlog Kanban Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/2)
 - [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Text-Version)
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp/Mock%20Up.pdf)
-- [Storyboard Sequences](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard%20Slides/Storyboard%20Slides%20V1.pdf)
+- [Storyboard Sequences Version 2](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard%20Slides/Storyboard%20Slides%20V1.pdf)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Object-Oriented-Analysis)
 - [Addressing Feedback](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Addressing-Feedback)
 - [Sprint Planning and Reviews](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Sprint-Planning-and-Reviews)
