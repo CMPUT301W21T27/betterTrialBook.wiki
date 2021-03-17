@@ -1,8 +1,8 @@
-### Planning
+## Planning
 
 Meetings are held weekly on Tuesday evenings. At each meeting we discuss our progress from last week, and assign new tasks once previous ones have been completed.
 
-Week 1 (March 3, 2021):
+### Week 1 (March 3, 2021):
 - US 04.01.01 Owners and experimenters can create a profile with a unique username and their desired contact information.
   - Natasha
 - US 04.02.01 Owners and experimenters can edit the contact information in their profile.
@@ -32,7 +32,7 @@ Other tasks:
 - Create model classes
   - All
 
-Week 2 (March 9, 2021):
+### Week 2 (March 9, 2021):
 - US 01.05.01 Experimenters can execute trials for an experiment and upload them to the experiment when they have an internet connection.
   - Shasta
 - US 04.03.01 Owners and experimenters can retrieve and view the profile of a presented username.
@@ -46,7 +46,7 @@ Other tasks:
 - Update mockups based on current application
   - Terence
 
-Week 3 (March 16, 2021):
+### Week 3 (March 16, 2021):
 - US 01.08.01 Owners can add users to a blacklist for their experiment, hiding and ignoring their trials for the experiment.
   - Chris
 - US 01.03.01 Owners can end an experiment. This leaves the results available and public but does not allow new results to be added.
