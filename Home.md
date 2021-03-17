@@ -11,14 +11,14 @@
 
 # Project Part 2 Deliverables
 - [Product Backlog Project Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/1)
-- [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Archive)
+- [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Text-Version)
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp.pdf)
 - [Storyboard Sequences](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/Storyboard%20Slides.pdf)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Object-Oriented-Analysis)
 
 # Project Part 3 Deliverables
 - [Product Backlog Kanban Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/2)
-- [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Archive)
+- [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Text-Version)
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp.pdf)
 - [Storyboard Sequences](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/Storyboard%20Slides.pdf)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Object-Oriented-Analysis)
