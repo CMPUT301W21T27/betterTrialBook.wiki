@@ -22,7 +22,7 @@
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp.pdf)
 - [Storyboard Sequences](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/Storyboard%20Slides.pdf)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Object-Oriented-Analysis)
-- [Addressing Feedback]()
+- [Addressing Feedback](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Addressing-Feedback)
 - [Sprint Planning and Reviews]()
 
 
