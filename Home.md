@@ -1,3 +1,31 @@
+## Team Members
+
+- name: githubusername
+- name: githubusername
+- name: githubusername
+- name: githubusername
+- name: githubusername
+- Shasta Johnsen-Sollos: Spazdaa
+
+
+
+# Project Part 2 Deliverables
+- [Product Backlog Project Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/1)
+- [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Archive)
+- [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp.pdf)
+- [Storyboard Sequences](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard.pdf)
+- Object-Oriented Analysis
+
+# Project Part 3 Deliverables
+- [Product Backlog Project Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/1)
+- [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Archive)
+- [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp.pdf)
+- [Storyboard Sequences](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard.pdf)
+- [Object-Oriented Analysis]()
+- [Addressing Feedback]()
+- [Sprint Planning and Reviews]()
+
+
 ### **Product Backlog**
 
 A text version of the backlog can be found [here](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Archive).
