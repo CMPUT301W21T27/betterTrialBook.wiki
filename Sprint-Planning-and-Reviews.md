@@ -53,4 +53,6 @@ Other tasks:
   - Nibras
 
 Other tasks:
+- For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues.
+  - All
 
