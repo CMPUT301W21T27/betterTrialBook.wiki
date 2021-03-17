@@ -3,7 +3,7 @@
 - name: githubusername
 - name: githubusername
 - name: githubusername
-- name: githubusername
+- Terence Pun: WingWing87
 - Nibras Alam: thenibs
 - Shasta Johnsen-Sollos: Spazdaa
 
