@@ -21,6 +21,7 @@ Week 1 (March 3, 2021):
   - Yash
 - US 02.02.01 Experimenters and owners can reply to questions about an experiment.
   - Yash
+
 Other tasks:
 - Make initial screen
   - Terence
@@ -36,6 +37,7 @@ Week 2 (March 9, 2021):
   - Shasta
 - US 04.03.01 Owners and experimenters can retrieve and view the profile of a presented username.
   - Natasha
+
 Other tasks:
 - Create unit tests for User class
   - Natasha
@@ -49,5 +51,6 @@ Week 3 (March 16, 2021):
   - Chris
 - US 01.03.01 Owners can end an experiment. This leaves the results available and public but does not allow new results to be added.
   - Nibras
+
 Other tasks:
 
