@@ -6,7 +6,7 @@ Total Story Points Completed: 31 / 61
 
 This is a text version of all the user stories relating to the product. Alternatively, there is a [Product Backlog Project Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/1). It is a visual compilation of issues/story points that are relevant for the application. 
 
-Each issue has a descriptive title, an issue number, a rationale, an amount of story points (1 to 5, increasing labour), a risk (High, Medium, Low) and a status. These issues are sorted into related categories, and then further sorted within those categories in descending order of risk. There are a total of 70 story points.
+Each issue has a descriptive title, an issue number, a rationale, an amount of story points (1 to 5, increasing labour), a risk (High, Medium, Low) and a status. These issues are sorted into related categories, and then further sorted within those categories in descending order of risk. There are a total of 61 story points.
 
 
 
