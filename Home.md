@@ -2,7 +2,7 @@
 
 - name: githubusername
 - name: githubusername
-- name: githubusername
+- Natasha Osmani: osmani2
 - Terence Pun: WingWing87
 - Nibras Alam: thenibs
 - Shasta Johnsen-Sollos: Spazdaa
