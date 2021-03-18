@@ -1,6 +1,6 @@
 # Backlog
 
-Total Story Points Completed: 0 / 61
+Total Story Points Completed: 31 / 61
 
 
 
