@@ -1,6 +1,6 @@
 # Backlog
 
-Total Story Points Completed: 0 / 70
+Total Story Points Completed: 0 / 61
 
 
 
@@ -28,7 +28,7 @@ Owners can unpublish an experiment.
 
 Rationale: In case a mistake is made when publishing the experiment, the user should be able to unpublish it so they can publish the proper experiment. This will be related to publishing experiments.
 
-Story Points: 3
+Story Points: 1
 
 Risk: Medium
 
@@ -50,7 +50,7 @@ Owners and experimenters can subscribe to an experiment to bookmark it for easy 
 
 Rationale: Allowing users to subscribe to an experiment makes it easier for the user to find the experiment again and view or add any new trial results. This will then allow the user to access the experiment through a bookmark. Any user will be able to add trials to an experiment, though, subscriptions are just for an individual user's convenience.
 
-Story Points: 4
+Story Points: 3
 
 Risk: Low
 
@@ -72,7 +72,7 @@ Owners can add users to a blacklist for their experiment, hiding and ignoring th
 
 Rationale: In case there are clear indications of bad results such as experimenters maliciously faking data, it is necessary to be able to remove those data entries so that the entire experiment's results are not ruined. This is related to adding trials to an experiment, as it allows the owner to monitor those added entries.
 
-Story Points: 4
+Story Points: 3
 
 Risk: Low
 
@@ -83,7 +83,7 @@ Owners and experimenters can observe statistics (quartiles, median, mean, stdev)
 
 Rationale: In cases where there are a lot of trials added to an experiment, it will be difficult to get an idea of the overall results of an experiment simply scrolling through those results. Thus, computing statistics for each experiment based on its respective trials will allow users to view details about results quickly and easily. This is related to adding trials to an experiment as each time a new trial is added, these statistics must be recomputed.
 
-Story Points: 5
+Story Points: 2
 
 Risk: Medium
 
@@ -94,7 +94,7 @@ Owners and experimenters can see histograms of the results of trials of an exper
 
 Rationale: In cases where there are a lot of trials added to an experiment, it will be difficult to get an idea of the overall results of an experiment simply scrolling through those results. Thus, computing statistics for each experiment based on its respective trials will allow users to view general results quickly and easily. This is related to adding trials to an experiment as each time a new trial is added, these statistics must be recomputed.
 
-Story Points: 5
+Story Points: 4
 
 Risk: Medium
 
@@ -105,7 +105,7 @@ Owners and experimenters can see plots of the results of trials of an experiment
 
 Rationale: In cases where there are a lot of trials added to an experiment, it will be difficult to get an idea of the results over time of an experiment simply scrolling through those results. Thus, computing statistics for each experiment based on its respective trials will allow users to view the results over time quickly and easily, providing insight into how results have changed as time has passed. This is related to adding trials to an experiment as each time a new trial is added, these statistics must be recomputed.
 
-Story Points: 5
+Story Points: 4
 
 Risk: Medium
 
@@ -119,7 +119,7 @@ Experimenters can post questions about an experiment.
 
 Rationale: This is important for allowing experimenters to ask for clarifications regarding the experiment, thus ensuring that the results are properly modeling what the owner wanted to find out. These questions can be answered and are thus related to the functionality of answering questions.
 
-Story Points: 4
+Story Points: 3
 
 Risk: Medium
 
@@ -130,7 +130,7 @@ Experimenters and owners can reply to questions about an experiment.
 
 Rationale: This allows users to make clarifications on the experiment so that the results are as accurate as possible for the data being researched. This is related to asking questions, as users can only answer a question if it is first asked.
 
-Story Points: 4
+Story Points: 3
 
 Risk: Medium
 
@@ -165,7 +165,7 @@ Experimenters can scan QR codes to indicate success or failure, or increment cou
 
 Rationale: Scanning a QR code will eliminate the need to search through the app to find the proper experiment to add trials to, making the trial adding process easier and more efficient. This is related to generating QR codes, as these codes need to be linked to the correct experiment.
 
-Story Points: 4
+Story Points: 2
 
 Risk: Low
 
@@ -176,7 +176,7 @@ Experimenters can register an arbitrary bar code (such as one off of their favou
 
 Rationale: This is a convenient solution for those who do not have access to a printer for printing off QR codes. This is related to scanning QR codes, as these bar codes will be scanned to indicate a certain result for a trial.
 
-Story Points: 3
+Story Points: 4
 
 Risk: Low
 
@@ -195,11 +195,11 @@ Owners and experimenters can create a profile with a unique username and their d
 
 Rationale: Tracking a profile for a user will allow others to see who contributes to their experiments, as well as providing a way to contact them if they have any questions about their results. 
 
-Story Points: 2
+Story Points: 3
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 US 04.02.01
 Owners and experimenters can edit the contact information in their profile.
@@ -210,7 +210,7 @@ Story Points: 2
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 US 04.03.01
 Owners and experimenters can retrieve and view the profile of a presented username.
@@ -230,7 +230,7 @@ Experimenters can specify a keyword and search for all experiments containing th
 
 Rationale: Searching allows users to find experiments that are related to topics that interest them in a quick and efficient manner. This will reduce the chances of certain experiments going unanswered because no one scrolled far enough to find them in the main list. This is related to publishing and unpublishing an experiment, as the list being searched must reflect those changes.
 
-Story Points: 1
+Story Points: 2
 
 Risk: Medium
 
@@ -241,7 +241,7 @@ Experimenters can see the description, owner username, and status of each result
 
 Rationale: These details will provide more information to users browsing the list of experiments, making it easier for users to find the kinds of experiments they would like to take part in. This is related to publishing and unpublishing an experiment, as the list being searched must reflect those changes.
 
-Story Points: 1
+Story Points: 2
 
 Risk: Low
 
