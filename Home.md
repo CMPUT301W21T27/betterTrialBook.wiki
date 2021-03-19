@@ -26,3 +26,4 @@
 - [Addressing Feedback](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Addressing-Feedback)
 - [Sprint Planning and Reviews](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Sprint-Planning-and-Reviews)
 - [Work Distribution](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Work-Distribution)
+- [Project Timeline](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Project-Timeline)
