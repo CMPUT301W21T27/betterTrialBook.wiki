@@ -1,3 +1,3 @@
-The UML diagram is version controlled in /docs. The file is called 'C301 UML Diagram.png'.
+The UML diagram is version controlled in /docs. The file is called 'Part 3 UML.png'.
 
-![](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/C301%20UML%20Diagram.png)
+![](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/Part%203%20UML.png)
