@@ -1,3 +1,5 @@
+# Will be scrapped, use work distribution page instead
+
 ## Planning
 
 Meetings are held weekly on Tuesday evenings. At each meeting we discuss our progress from last week, and assign new tasks once previous ones have been completed.
