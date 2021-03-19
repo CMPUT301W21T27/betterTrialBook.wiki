@@ -1,7 +1,7 @@
 ## Team Members
 
 - name: githubusername
-- name: githubusername
+- Chris Wen: ChrisWen980
 - Natasha Osmani: osmani2
 - Terence Pun: WingWing87
 - Nibras Alam: thenibs
