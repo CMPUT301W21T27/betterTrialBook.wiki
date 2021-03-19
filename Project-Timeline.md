@@ -1,4 +1,4 @@
-### ***Total Story Points For Project: 61***
+# **Total Story Points For Project: 61**
 
 ## Planning
 
