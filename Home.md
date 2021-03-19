@@ -18,7 +18,7 @@
 
 # Project Part 3 Deliverables
 - [Code Base](https://github.com/CMPUT301W21T27/betterTrialBook/tree/main/code)
-- [JavaDocs]()
+- [JavaDocs](https://github.com/CMPUT301W21T27/betterTrialBook/tree/main/doc/javadocs)
 - [Product Backlog Kanban Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/2)
 - [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Text-Version)
 - [Addressing Feedback](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Addressing-Feedback)
