@@ -2,9 +2,9 @@ Project Total Story Points: 61
 
 ## Part 3
 
-| Week | User Story |          Summary           | Story Points | Completion |
+| Week | User Story | Summary | Story Points | Completion |
 | --- | --- | --- | --- | --- |
-| Mar. 3 - 9 | [US 04.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/16) | Profile creation with a unique username and contact information. | 3 | Yes |
+| Mar. 3 - 9 | [US 04.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/16) | Create profile with a username and contact information. | 3 | Yes |
 | Mar. 3 - 9 | [US 04.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/17) | Edit the contact information in profile. | 2 | Yes |
 | Mar. 3 - 9 | [US 05.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/20) | View description, username, and status of each search result. | 2 | No |
 | Mar. 3 - 9 | [US 01.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/1) | Owners can publish an experiment. | 3 | No |
