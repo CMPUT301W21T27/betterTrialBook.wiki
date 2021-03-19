@@ -21,7 +21,7 @@ Story Points: 3
 
 Risk: High
 
-Status: TODO
+Status: Completed
 
 US 01.02.01
 Owners can unpublish an experiment.
@@ -32,7 +32,7 @@ Story Points: 1
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 01.03.01
 Owners can end an experiment. This leaves the results available and public but does not allow new results to be added.
@@ -43,7 +43,7 @@ Story Points: 2
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 01.04.01
 Owners and experimenters can subscribe to an experiment to bookmark it for easy access.
@@ -65,7 +65,7 @@ Story Points: 4
 
 Risk: High
 
-Status: TODO
+Status: Completed
 
 US 01.08.01
 Owners can add users to a blacklist for their experiment, hiding and ignoring their trials for the experiment.
@@ -123,7 +123,7 @@ Story Points: 3
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 02.02.01
 Experimenters and owners can reply to questions about an experiment.
@@ -134,7 +134,7 @@ Story Points: 3
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 02.03.01
 Experimenters and owners can browse questions and replies about an experiment.
@@ -145,7 +145,7 @@ Story Points: 3
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 ### QR Codes
 
@@ -221,7 +221,7 @@ Story Points: 2
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 ### Searching
 
@@ -234,7 +234,7 @@ Story Points: 2
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 05.02.01
 Experimenters can see the description, owner username, and status of each result returned by a search.
@@ -245,7 +245,7 @@ Story Points: 2
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 
 
@@ -260,7 +260,7 @@ Story Points: 1
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 06.02.01
 Experimenters can add Geo-locations to trials for experiments.
