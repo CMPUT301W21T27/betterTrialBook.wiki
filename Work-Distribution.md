@@ -8,8 +8,7 @@
 
 ### Nibras
 - Debugged a major issue where Firestore was found to be asynchronous and found a solution using callbacks to ensure data is retrieved and used correctly 
-- Generated unique ID for each user
-- Unique ID for each user stored across persistent runs of the app on a device
+- Generated unique ID for each user to be stored across persistent runs of the app on a device
 - Connected several activities and onClickListeners together
 - Added all owner functionality/visibility (only owners see publish/unpublish/end/start; closed experiments don't allow further trials)
 - Added search results filter (unpublished only visible to owners) and owner username displaying
