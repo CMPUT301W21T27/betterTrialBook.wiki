@@ -41,7 +41,7 @@ Other tasks:
 Other tasks:
 - Create unit tests for User class
   - Natasha
-- Create UI tests for for ProfileView and Signup UI tests
+- Create UI tests for for ProfileView and Signup Activities
   - Natasha
 - Update mockups based on current application
   - Terence
