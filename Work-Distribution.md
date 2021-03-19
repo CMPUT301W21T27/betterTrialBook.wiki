@@ -1,7 +1,10 @@
 ## Part 3
 
 ### Yash
-- 
+- Created the forum activities (View/post questions and replies)
+- Worked on fetching + deserializing trials
+- Helped setup code to use emulator during testing
+- Worked on UML Class diagram
 
 ### Nibras
 - 
