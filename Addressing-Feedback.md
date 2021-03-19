@@ -9,4 +9,4 @@
 - [Try to detail storyboard by user story ID.](https://github.com/CMPUT301W21T27/betterTrialBook/issues/41)
   - [Storyboard](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard%20Slides/StoryBoard%20Slides%20V2.pdf) now has the corresponding user story ID. (Story Board Slides V2)
 - [The way to add the notation to the UML Diagram is incorrect. All the notations should be contained in the note pad.](https://github.com/CMPUT301W21T27/betterTrialBook/issues/42)
-  - TODO
+  - The [UML](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/Part%203%20UML.png) has been updated with proper notations.
