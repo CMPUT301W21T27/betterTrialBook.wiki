@@ -9,7 +9,7 @@ Project Total Story Points: 61
 | Mar. 3 - 9 | [US 05.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/20) | View description, owner username, and status of each search result. | 2 | No |
 | Mar. 3 - 9 | [US 01.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/1) | Owners can publish an experiment. | 3 | No |
 | Mar. 3 - 9 | [US 01.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/2) | Owners can unpublish an experiment. | 1 | No |
-| Mar. 3 - 9 | [US 06.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/21) | Owners can specify whether a Geo-location is required for trials of the experiment. | 1 | No |
+| Mar. 3 - 9 | [US 06.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/21) | Owners can specify whether a Geo-location is required for the experiment. | 1 | No |
 | Mar. 3 - 9 | [US 02.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/10) | Experimenters can post questions about an experiment. | 3 | No |
 | Mar. 3 - 9 | [US 02.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/12) | Browse questions and replies about an experiment. | 3 | No |
 | Mar. 3 - 9 | [US 05.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/19) | Search for all experiments containing a specified keyword. | 2 | No |
