@@ -15,7 +15,11 @@
 - Added reusable confirmation fragment 
 
 ### Terence
-- 
+- Create Initial Screen Display and the search result display.
+- Create search by keyword function to search related experiments in the Database 
+- Helped with the Screen Display design for Sign-Up Screen
+- Create the Mock Up and re-work the Story Board Sequence (Adjust the feedback)
+- Generally change the screen display design to be consistent with Story Board and Mock Up
 
 ### Natasha
 - User class
