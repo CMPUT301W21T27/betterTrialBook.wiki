@@ -16,7 +16,7 @@ Project Total Story Points: 61
 | Mar. 3 - 9 | [US 02.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/11) | Reply to questions about an experiment. | 3 | No |
 | Mar. 9 - 16 | [US 01.05.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/5) | Execute trials and upload them to an experiment. | 4 | No |
 | Mar. 9 - 16 | [US 04.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/18) | Retrieve and view the profile of a presented username. | 2 | No |
-| Mar. 16 - 23 | [US 01.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/3) | Owners can end an experiment leaving the results to be viewed. | 2 | No |
-| Mar. 16 - 23 | [US 01.08.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/6) | Owners can blacklist users for their experiment, hiding their trials. | 3 | No |
+| Mar. 16 - 23 | [US 01.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/3) | Owners can end an experiment. | 2 | No |
+| Mar. 16 - 23 | [US 01.08.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/6) | Owners can blacklist users, hiding their trials. | 3 | No |
 
 Total Points Completed: 31
