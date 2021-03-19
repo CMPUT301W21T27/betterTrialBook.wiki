@@ -33,7 +33,10 @@
 - Added a firebase emulator for ProfileView and Signup UI tests
 
 ### Chris
-- 
+- Created the Firestore
+- Worked on creating and publishing an experiment onto the Firestore
+- Wrote the UI tests for creating and publishing an experiment
+- Worked on unpublishing experiments from the Firestore
 
 ### Shasta
 - Worked on creating and publishing an experiment (Experiment class, ExperimentInfo class, )
