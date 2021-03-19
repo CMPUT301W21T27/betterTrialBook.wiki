@@ -24,4 +24,8 @@
 - 
 
 ### Shasta
-- 
+- Worked on creating and publishing an experiment (Experiment class, ExperimentInfo class, )
+- Worked on adding trials to an experiment (CustomTrialList, Trial class and subclasses)
+- Wrote unit tests for experiment classes and trial classes
+- Created wiki pages for Part 3 deliverables
+
