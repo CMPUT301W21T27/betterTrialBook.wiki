@@ -1,5 +1,9 @@
 Project Total Story Points: 61
 
+## Planning
+
+Meetings are held weekly on Tuesday evenings. At each meeting we discuss our progress from last week, and assign new tasks once previous ones have been completed. The following tables show the user stories assigned for each week, and their completion status by the end of the project part.
+
 ## Part 3
 
 | Week | User Story | Summary | Story Points | Completion |
