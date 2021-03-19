@@ -41,7 +41,7 @@ Other tasks:
 Other tasks:
 - Create unit tests for User class
   - Natasha
-- Create UI tests for User class
+- Create UI tests for for ProfileView and Signup UI tests
   - Natasha
 - Update mockups based on current application
   - Terence
@@ -55,4 +55,6 @@ Other tasks:
 Other tasks:
 - For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues.
   - All
+- Added a firebase emulator for ProfileView and Signup UI tests
+  - Natasha
 
