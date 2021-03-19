@@ -21,7 +21,7 @@
 - [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Text-Version)
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/MockUp/Mock%20Up.pdf)
 - [Storyboard Sequences Version 2](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/doc/StoryBoard%20Slides/StoryBoard%20Slides%20V2.pdf)
-- [Storyboard Slides to Edit](https://docs.google.com/presentation/d/1jQ6UVZW_onLbenGGe2NywHB23RtlpMxr7iWmw5E44Jg/edit?usp=sharing)
+- [comment]: <>([Storyboard Slides to Edit](https://docs.google.com/presentation/d/1jQ6UVZW_onLbenGGe2NywHB23RtlpMxr7iWmw5E44Jg/edit?usp=sharing)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Object-Oriented-Analysis)
 - [Addressing Feedback](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Addressing-Feedback)
 - [Sprint Planning and Reviews](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Sprint-Planning-and-Reviews)
