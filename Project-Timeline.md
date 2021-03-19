@@ -7,7 +7,7 @@ Project Total Story Points: 61
 | Mar. 3 - 9 | [US 04.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/16) | Profile creation with a unique username and contact information. | 3 | Yes |
 | Mar. 3 - 9 | [US 04.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/17) | Edit the contact information in profile. | 2 | Yes |
 | Mar. 3 - 9 | [US 05.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/20) | View description, owner username, and status of each search result. | 2 | No |
-| Mar. 3 - 9 | [US 01.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/1) | Owners can publish an experiment with a description, region, and min. number of trials. | 3 | No |
+| Mar. 3 - 9 | [US 01.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/1) | Owners can publish an experiment. | 3 | No |
 | Mar. 3 - 9 | [US 01.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/2) | Owners can unpublish an experiment. | 1 | No |
 | Mar. 3 - 9 | [US 06.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/21) | Owners can specify whether a Geo-location is required for trials of the experiment. | 1 | No |
 | Mar. 3 - 9 | [US 02.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/10) | Experimenters can post questions about an experiment. | 3 | No |
