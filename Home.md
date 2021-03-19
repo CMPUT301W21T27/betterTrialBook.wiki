@@ -1,6 +1,6 @@
 ## Team Members
 
-- name: githubusername
+- Yash Bhandari: Yash-Bhandari
 - Chris Wen: ChrisWen980
 - Natasha Osmani: osmani2
 - Terence Pun: WingWing87
