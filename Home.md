@@ -25,7 +25,6 @@
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/MockUp/Mock%20Up.pdf)
 - [Storyboard Sequences Version 2](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/StoryBoard%20Slides/StoryBoard%20Slides%20V2.pdf)
 - [UML / Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/Part%203%20UML.png)
-
 - [Work Distribution](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Work-Distribution)
 - [Project Timeline](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Project-Timeline)
 <!--- - [Sprint Planning and Reviews](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Sprint-Planning-and-Reviews) -->
