@@ -4,7 +4,7 @@ Project Total Story Points: 61
 
 | Week | User Story | Summary | Story Points | Completion |
 | --- | --- | --- | --- | --- |
-| Mar. 3 - 9 | [US 04.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/16) | Owners and experimenters can create a profile with a unique username and their contact information. | 3 | Yes |
+| Mar. 3 - 9 | [US 04.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/16) | Profile creation with a unique username and contact information. | 3 | Yes |
 | Mar. 3 - 9 | [US 04.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/17) | Owners and experimenters can edit the contact information in their profile. | 2 | Yes |
 | Mar. 3 - 9 | [US 05.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/20) | Experimenters can see the description, owner username, and status of each result returned by a search. | 2 | No |
 | Mar. 3 - 9 | [US 01.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/1) | Owners can publish an experiment with a description, a region, and a minimum number of trials. | 3 | No |
