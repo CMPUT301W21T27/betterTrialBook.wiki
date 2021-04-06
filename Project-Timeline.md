@@ -32,7 +32,7 @@ Total Points Completed: 31
 | Mar. 23 - 30 | [US 01.04.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/4) | Subscribe to bookmark an experiment. | 3 | No |
 | Mar. 23 - 30 | [US 01.09.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/7) | Observe trial statistics for an experiment. | 2 | No |
 | Mar. 23 - 30 | [US 01.06.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/8) | View histograms of the results of an experiment's trials. | 4 | No |
-| Mar. 23 - 30 | [US 01.07.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/9) | View plots of the results of an experiment's trials over time. | 4 | No |
+| Mar. 23 - 30 | [US 01.07.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/9) | View plots of an experiment's trials over time. | 4 | No |
 | Mar. 23 - 30 | [US 03.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/13) | Generate printable QR codes for a trial's results. | 2 | No |
 | Mar. 23 - 30 | [US 03.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/14) | Scan QR codes to indicate results of an experiment's trial. | 2 | No |
 | Mar. 23 - 30 | [US 03.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/15) | Register arbitrary bar codes to indicate results. | 4 | No |
