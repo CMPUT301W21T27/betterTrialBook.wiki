@@ -35,7 +35,7 @@
 - [JavaDocs](https://cmput301w21t27.github.io/betterTrialBook/)
 - [Product Backlog Kanban Board](https://github.com/CMPUT301W21T27/betterTrialBook/projects/2)
 - [Product Backlog Text Version](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Product-Backlog-Text-Version)
-- [Addressing Feedback](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Addressing-Feedback-Part-3)
+- [Addressing Feedback](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Addressing-Feedback-Part-4)
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/MockUp/Mock%20Up.pdf)
 - [Storyboard Sequences Version 2](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/StoryBoard%20Slides/StoryBoard%20Slides%20V2.pdf)
 - [UML / Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/Part%203%20UML.png)
