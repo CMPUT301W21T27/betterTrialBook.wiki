@@ -39,6 +39,6 @@ Total Points Completed: 31
 | Mar. 23 - 30 | [US 06.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/22) | Add a geolocation to trials for experiments. | 1 | No |
 | Mar. 23 - 30 | [US 06.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/23) | Display warning for experiments requiring geolocations. | 1 | No |
 | Mar. 23 - 30 | [US 06.04.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/24) | View a map of all trial geolocations for an experiment. | 4 | No |
-| Mar. 30 - Apr. 6 | [US 01.08.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/6) | Owners can blacklist users, hiding their trials. | 3 | No |
+| Mar. 30 - 6 | [US 01.08.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/6) | Owners can blacklist users, hiding their trials. | 3 | No |
 
 Total Points Completed: 31
