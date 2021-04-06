@@ -20,7 +20,7 @@
 - [UML interface CallBack<T> should show relationships.](https://github.com/CMPUT301W21T27/betterTrialBook/issues/54)
   - TODO
 - [Show all published experiments for a user](https://github.com/CMPUT301W21T27/betterTrialBook/issues/55)
-  -TODO
+  - TODO
 - [Add an edit/delete feature for owned experiments](https://github.com/CMPUT301W21T27/betterTrialBook/issues/56)
   - TODO
 - [Add license to GitHub Repository](https://github.com/CMPUT301W21T27/betterTrialBook/issues/57)
