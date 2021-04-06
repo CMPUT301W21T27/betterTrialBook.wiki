@@ -13,4 +13,15 @@
 
 ### Project Part 4
 
-- []()
+- [Add more comments for classes.](https://github.com/CMPUT301W21T27/betterTrialBook/issues/52)
+  - 
+- [Include proper citations in comments or README](https://github.com/CMPUT301W21T27/betterTrialBook/issues/53)
+  - 
+- [UML interface CallBack<T> should show relationships.](https://github.com/CMPUT301W21T27/betterTrialBook/issues/54)
+  - 
+- [Show all published experiments for a user](https://github.com/CMPUT301W21T27/betterTrialBook/issues/55)
+  -
+- [Add an edit/delete feature for owned experiments](https://github.com/CMPUT301W21T27/betterTrialBook/issues/56)
+  - 
+- [Add license to GitHub Repository](https://github.com/CMPUT301W21T27/betterTrialBook/issues/57)
+  - 
