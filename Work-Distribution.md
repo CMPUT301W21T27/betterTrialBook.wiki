@@ -44,3 +44,24 @@
 - Wrote unit tests for experiment classes and trial classes
 - Created wiki pages for Part 3 deliverables
 
+
+## Part 4
+
+### Yash
+- TODO
+
+### Nibras
+- TODO
+
+### Terence
+- TODO
+
+### Natasha
+- TODO
+
+### Chris
+- TODO
+
+### Shasta
+- TODO
+
