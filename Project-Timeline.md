@@ -24,3 +24,21 @@ Meetings are held weekly on Tuesday evenings. At each meeting we discuss our pro
 | Mar. 16 - 23 | [US 01.08.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/6) | Owners can blacklist users, hiding their trials. | 3 | No |
 
 Total Points Completed: 31
+
+## Part 4
+
+| Week | User Story | Summary | Story Points | Completion |
+| --- | --- | --- | --- | --- |
+| Mar. 23 - 30 | [US 01.04.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/4) | Subscribe to bookmark an experiment. | 3 | No |
+| Mar. 23 - 30 | [US 01.09.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/7) | Observe trial statistics for an experiment. | 2 | No |
+| Mar. 23 - 30 | [US 01.06.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/8) | View histograms of the results of an experiment's trials. | 4 | No |
+| Mar. 23 - 30 | [US 01.07.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/9) | View plots of the results of an experiment's trials over time. | 4 | No |
+| Mar. 23 - 30 | [US 03.01.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/13) | Generate printable QR codes for an experiment's trial results. | 2 | No |
+| Mar. 23 - 30 | [US 03.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/14) | Scan QR codes to indicate results of an experiment's trial. | 2 | No |
+| Mar. 23 - 30 | [US 03.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/15) | Register arbitrary bar codes to indicate an experiment's result. | 4 | No |
+| Mar. 23 - 30 | [US 06.02.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/22) | Add a geolocation to trials for experiments. | 1 | No |
+| Mar. 23 - 30 | [US 06.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/23) | Display warning for experiments requiring geolocations. | 1 | No |
+| Mar. 23 - 30 | [US 06.04.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/24) | View a map of all trial geolocations for an experiment. | 4 | No |
+| Mar. 30 - Apr. 6 | [US 01.08.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/6) | Owners can blacklist users, hiding their trials. | 3 | No |
+
+Total Points Completed: 31
