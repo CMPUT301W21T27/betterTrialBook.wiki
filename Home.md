@@ -38,7 +38,7 @@
 - [Addressing Feedback](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Addressing-Feedback)
 - [User Interface Mockup](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/MockUp/Mock%20Up.pdf)
 - [Storyboard Sequences Version 2](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/StoryBoard%20Slides/StoryBoard%20Slides%20V2.pdf)
-- [Storyboard Google Slides] (https://docs.google.com/presentation/d/1jQ6UVZW_onLbenGGe2NywHB23RtlpMxr7iWmw5E44Jg/edit#slide=id.gbfb9a8aa59_0_0)
+- [Storyboard Google Slides](https://docs.google.com/presentation/d/1jQ6UVZW_onLbenGGe2NywHB23RtlpMxr7iWmw5E44Jg/edit#slide=id.gbfb9a8aa59_0_0)
 - [UML / Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/Part%203%20UML.png)
 - [Work Distribution](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Work-Distribution)
 - [Project Timeline](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Project-Timeline)
