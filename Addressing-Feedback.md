@@ -24,4 +24,4 @@
 - [Add an edit/delete feature for owned experiments](https://github.com/CMPUT301W21T27/betterTrialBook/issues/56)
   - TODO
 - [Add license to GitHub Repository](https://github.com/CMPUT301W21T27/betterTrialBook/issues/57)
-  - TODO
+  - [MIT License](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/LICENSE) added to repository.
