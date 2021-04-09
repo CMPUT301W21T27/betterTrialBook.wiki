@@ -23,7 +23,7 @@ Meetings are held weekly on Tuesday evenings. At each meeting we discuss our pro
 | Mar. 16 - 23 | [US 01.03.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/3) | Owners can end an experiment. | 2 | Yes |
 | Mar. 16 - 23 | [US 01.08.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/6) | Owners can blacklist users, hiding their trials. | 3 | No |
 
-Total Points Completed: 31
+Total Points Completed in Part 3: 31
 
 ## Part 4
 
@@ -41,4 +41,5 @@ Total Points Completed: 31
 | Mar. 23 - 30 | [US 06.04.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/24) | View a map of all trial geolocations for an experiment. | 4 | No |
 | Mar. 23 - 30 | [US 01.08.01](https://github.com/CMPUT301W21T27/betterTrialBook/issues/6) | Owners can blacklist users, hiding their trials. | 3 | No |
 
-Total Points Completed: 31
+Total Points Completed in Part 4: 30
+Total Points Completed: 61 
