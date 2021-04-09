@@ -16,7 +16,7 @@
 - [Add more comments for classes.](https://github.com/CMPUT301W21T27/betterTrialBook/issues/52)
   - A number of functions were further commented (especially the Activities and DAL classes)
 - [Include proper citations in comments or README](https://github.com/CMPUT301W21T27/betterTrialBook/issues/53)
-  - TODO
+  - The main Github page [README](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/README.md) features citations referenced
 - [UML interface CallBack<T> should show relationships.](https://github.com/CMPUT301W21T27/betterTrialBook/issues/54)
   - The [UML](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/C301%20UML%20Diagram%20Part%204.png) has been updated
 - [Show all published experiments for a user](https://github.com/CMPUT301W21T27/betterTrialBook/issues/55)
