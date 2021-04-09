@@ -63,5 +63,11 @@
 - TODO
 
 ### Shasta
-- TODO
+- Worked on polishing and adapting Trial classes to correctly fit the requirements
+- Added the functionality to select a geolocation for a trial, enforcing it if the experiment requires it
+- Added option to view all geolocations for trials of an experiment
+- Unit tests for geolocation and updated the previous ones for Trials
+- Updated documentation and comments for various classes
+- Updated parts of the wiki for part 4 deliverables
+- Updated the UML to reflect new changes to the project design
 
