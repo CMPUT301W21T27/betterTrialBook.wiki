@@ -48,7 +48,9 @@
 ## Part 4
 
 ### Yash
-- TODO
+- Created the QR Scanner activity
+- Allow users to generate a QR code for a given trial, stored in Firebase
+- Allow users to add new trials to experiment after scanning a QR Code
 
 ### Nibras
 - TODO
