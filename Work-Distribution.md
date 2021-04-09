@@ -53,7 +53,11 @@
 - Allow users to add new trials to experiment after scanning a QR Code
 
 ### Nibras
-- TODO
+- Added experimenter subscription feature and automatic display of subscribed experiments
+- Added owner blacklist feature and real-time updates
+- Feedback Incorporated: Display all published experiments by default for a user
+- Feedback Incorporated: Add an edit/delete feature for owned experiments
+- Ensured all classes and non-override functions were fully commented and formatted for proper Javadoc generation
 
 ### Terence
 - Create Statistic class for statistic information calculation
@@ -64,6 +68,8 @@
 
 ### Natasha
 - TO-DO 
+- Added subscription activity
+- Created several UI Tests and general UI bug fixes
 - Updated Story Board Sequence (Current Version: 3)
 
 ### Chris
