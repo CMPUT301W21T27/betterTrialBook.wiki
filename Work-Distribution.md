@@ -75,7 +75,10 @@
 - Updated Story Board Sequence (Current Version: 3)
 
 ### Chris
-- TODO
+- Added the functionality for the app to find your location, as well as selecting different geolocations if the user wants to.
+- Helped work on storing the locations of markers on the map.
+- Created the UI tests for geolocation.
+- Changed the display of the app, such as the font of the words, the coloring for the app, and the background for the app.
 
 ### Shasta
 - Worked on polishing and adapting Trial classes to correctly fit the requirements
