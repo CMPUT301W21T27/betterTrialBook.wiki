@@ -18,7 +18,7 @@
 - [Include proper citations in comments or README](https://github.com/CMPUT301W21T27/betterTrialBook/issues/53)
   - TODO
 - [UML interface CallBack<T> should show relationships.](https://github.com/CMPUT301W21T27/betterTrialBook/issues/54)
-  - The [UML](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/Part%203%20UML.png) has been updated
+  - The [UML](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/C301%20UML%20Diagram%20Part%204.png) has been updated
 - [Show all published experiments for a user](https://github.com/CMPUT301W21T27/betterTrialBook/issues/55)
   - The main page by default displays all published experiments (or when the search bar is empty)
 - [Add an edit/delete feature for owned experiments](https://github.com/CMPUT301W21T27/betterTrialBook/issues/56)
