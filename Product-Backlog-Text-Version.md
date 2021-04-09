@@ -54,7 +54,7 @@ Story Points: 3
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 US 01.05.01
 Experimenters can execute trials for an experiment and upload them to the experiment when they have an internet connection.
@@ -76,7 +76,7 @@ Story Points: 3
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 US 01.09.01
 Owners and experimenters can observe statistics (quartiles, median, mean, stdev) about current trials of an experiment.
@@ -87,7 +87,7 @@ Story Points: 2
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 01.06.01
 Owners and experimenters can see histograms of the results of trials of an experiment.
@@ -98,7 +98,7 @@ Story Points: 4
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 01.07.01
 Owners and experimenters can see plots of the results of trials of an experiment over time.
@@ -109,7 +109,7 @@ Story Points: 4
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 
 ### Questions
@@ -158,7 +158,7 @@ Story Points: 2
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 US 03.02.01
 Experimenters can scan QR codes to indicate success or failure, or increment counts for a specific experiment's trials.
@@ -169,7 +169,7 @@ Story Points: 2
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 US 03.03.01
 Experimenters can register an arbitrary bar code (such as one off of their favourite book) to indicate a specific type of result for a trial.
@@ -180,7 +180,7 @@ Story Points: 4
 
 Risk: Low
 
-Status: TODO
+Status: Completed
 
 
 
@@ -271,7 +271,7 @@ Story Points: 1
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 06.03.01
 Experimenters will be warned about experiments requiring geo-locations submitted for their trials.
@@ -282,7 +282,7 @@ Story Points: 1
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
 
 US 06.04.01
 Experimenters can see a map of geo-locations of each trial (that has a geo-location) for each experiment.
@@ -293,4 +293,4 @@ Story Points: 4
 
 Risk: Medium
 
-Status: TODO
+Status: Completed
