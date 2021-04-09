@@ -56,10 +56,15 @@
 - TODO
 
 ### Terence
-- TODO
+- Create Statistic class for statistic information calculation
+- Create Test Unit related to the statistic information calculation
+- Add functionality and layout for the Histogram
+- Add functionality and layout for the Line Graph 
+- Updated User Interface Mock-Up (Current Version :2)
 
 ### Natasha
-- TODO
+- TO-DO 
+- Updated Story Board Sequence (Current Version: 3)
 
 ### Chris
 - TODO
