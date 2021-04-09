@@ -67,9 +67,11 @@
 - Updated User Interface Mock-Up (Current Version :2)
 
 ### Natasha
-- TO-DO 
-- Added subscription activity
-- Created several UI Tests and general UI bug fixes
+- General De-bugging
+- Updated Signup, ProfileView, ExperimentAdd UI tests 
+- Created ViewExperimenterProfile and Stats UI tests
+- Touched up the UI to fit on any screen size and to be rotation compatible (landscape mode)
+- Created Warning fragment for experiments that require geolocations
 - Updated Story Board Sequence (Current Version: 3)
 
 ### Chris
