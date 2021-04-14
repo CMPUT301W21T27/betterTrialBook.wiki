@@ -41,4 +41,5 @@
 - [UML / Object-Oriented Analysis](https://github.com/CMPUT301W21T27/betterTrialBook/blob/main/docs/originalDocs/part4UML.png)
 - [Work Distribution](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Work-Distribution)
 - [Project Timeline](https://github.com/CMPUT301W21T27/betterTrialBook/wiki/Project-Timeline)
+- [Demo Video](https://drive.google.com/file/d/1Xs-gcudrtu21Gy8KS6HKwDnzvqYNxsdj/view?usp=sharing)
 
